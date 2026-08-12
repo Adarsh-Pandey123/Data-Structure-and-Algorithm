@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
+| [0074-search-a-2d-matrix](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0560-subarray-sum-equals-k) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0035-search-insert-position) |
+| [0074-search-a-2d-matrix](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1539-kth-missing-positive-number) |
@@ -50,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
+| [0074-search-a-2d-matrix](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 ## Algorithm X
 |  |
 | ------- |
