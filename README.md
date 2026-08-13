@@ -65,6 +65,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
+| [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0008-string-to-integer-atoi) |
+| [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
 |  |
