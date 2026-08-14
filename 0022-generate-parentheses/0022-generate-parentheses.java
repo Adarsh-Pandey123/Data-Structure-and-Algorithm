@@ -4,7 +4,7 @@ class Solution {
     }
         
     static List<String> gp(String p,int s,int f, int n,List<String> a){
-        if (s==n && f==n){
+        if (f==n){
             a.add(p);
         }
         if (s<n){
