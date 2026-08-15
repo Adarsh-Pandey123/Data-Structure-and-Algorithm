@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0004-median-of-two-sorted-arrays](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0004-median-of-two-sorted-arrays) |
 | [0035-search-insert-position](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0039-combination-sum) |
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
+| [0039-combination-sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0039-combination-sum) |
 ## Matrix
 |  |
 | ------- |
