@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0004-median-of-two-sorted-arrays) |
+| [0191-number-of-1-bits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 ## Math
 |  |
@@ -119,5 +120,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0191-number-of-1-bits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0260-single-number-iii) |
 <!---LeetCode Topics End-->
