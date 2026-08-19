@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0004-median-of-two-sorted-arrays) |
+| [0011-container-with-most-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0015-3sum) |
 | [0035-search-insert-position](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0035-search-insert-position) |
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
@@ -74,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
@@ -125,4 +127,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0260-single-number-iii) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
