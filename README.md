@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
+| [0141-linked-list-cycle](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0560-subarray-sum-equals-k) |
 ## Backtracking
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0015-3sum) |
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
+| [0141-linked-list-cycle](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
 ## Dynamic Programming
 |  |
@@ -136,8 +138,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0141-linked-list-cycle](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 ## Recursion
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0021-merge-two-sorted-lists) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0141-linked-list-cycle](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 <!---LeetCode Topics End-->
