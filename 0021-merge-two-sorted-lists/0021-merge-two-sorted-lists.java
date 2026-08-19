@@ -25,16 +25,7 @@ class Solution {
             }
             
         }
-        while(list1!=null){
-            ans.next=list1;
-            list1=list1.next;
-            ans=ans.next;
-        }
-        while(list2!=null){
-            ans.next=list2;
-            list2=list2.next;
-            ans=ans.next;
-        }
+        ans.next=(list1!=null)?list1:list2;
         return head.next;
 
     }
