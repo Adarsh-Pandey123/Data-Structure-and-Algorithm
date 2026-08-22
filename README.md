@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0004-median-of-two-sorted-arrays) |
+| [0148-sort-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 | [0191-number-of-1-bits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 ## Math
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0141-linked-list-cycle](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
 | [0876-middle-of-the-linked-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0876-middle-of-the-linked-list) |
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0015-3sum) |
+| [0148-sort-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
 ## Counting
 |  |
@@ -146,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0083-remove-duplicates-from-sorted-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0141-linked-list-cycle](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
+| [0148-sort-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 | [0876-middle-of-the-linked-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0876-middle-of-the-linked-list) |
 ## Recursion
 |  |
@@ -156,4 +160,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
