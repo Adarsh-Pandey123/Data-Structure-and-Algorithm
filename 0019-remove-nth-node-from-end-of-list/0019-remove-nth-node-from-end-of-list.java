@@ -10,9 +10,7 @@
  */
 class Solution {
     public ListNode removeNthFromEnd(ListNode head, int n) {
-        if(head.next==null){
-            return null;
-        }
+        
         ListNode temp=head;
         int l=0;
         while(temp!=null){
