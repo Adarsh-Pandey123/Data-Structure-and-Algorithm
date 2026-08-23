@@ -25,11 +25,8 @@ class Solution {
         while(l-->0){
             temp=temp.next;
         }
-        if(temp.next!=null && temp.next.next!=null){
-        temp.next=temp.next.next;}
-        else{
-            temp.next=null;
-        }
+        temp.next=temp.next.next;
+       
         return head;
     }
 }
