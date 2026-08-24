@@ -13,6 +13,21 @@ public class Solution {
     public ListNode getIntersectionNode(ListNode headA, ListNode headB) {
         ListNode temp1=headA;
         ListNode temp2=headB;
+
+        while(temp1!=temp2){
+            if(temp1==null){
+                temp1=headB;
+            }
+            else{temp1=temp1.next;}
+
+            if(temp2==null){
+                temp2=headA;
+            }
+            else{temp2=temp2.next;}
+        }
+        return temp1;
+        /*ListNode temp1=headA;
+        ListNode temp2=headB;
         while(temp1!=null){
             while(temp2!=null){
                 if(temp1==temp2){
@@ -23,6 +38,6 @@ public class Solution {
             temp2=headB;
             temp1=temp1.next;
         }
-        return null;
+        return null;*/
     }
 }
