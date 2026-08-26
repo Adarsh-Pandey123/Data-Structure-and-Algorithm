@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0260-single-number-iii) |
+| [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0560-subarray-sum-equals-k) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
@@ -58,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
+| [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0560-subarray-sum-equals-k) |
 ## Backtracking
 |  |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0143-reorder-list) |
+| [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 ## Monotonic Stack
@@ -116,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0084-largest-rectangle-in-histogram) |
+| [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 ## Sorting
 |  |
 | ------- |
