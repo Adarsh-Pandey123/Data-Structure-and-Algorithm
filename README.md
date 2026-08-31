@@ -52,12 +52,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0070-climbing-stairs) |
 | [0371-sum-of-two-integers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0371-sum-of-two-integers) |
 ## Hash Table
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0013-roman-to-integer) |
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
 | [0141-linked-list-cycle](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
@@ -150,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0008-string-to-integer-atoi](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0013-roman-to-integer) |
 | [0020-valid-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
