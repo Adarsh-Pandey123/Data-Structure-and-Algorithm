@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0048-rotate-image](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0084-largest-rectangle-in-histogram) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
@@ -69,12 +70,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0022-generate-parentheses) |
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
 | [0039-combination-sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0039-combination-sum) |
+| [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 ## Matrix
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0037-sudoku-solver) |
 | [0048-rotate-image](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 ## Algorithm X
 |  |
@@ -148,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0008-string-to-integer-atoi) |
 | [0020-valid-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0022-generate-parentheses) |
+| [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
@@ -215,4 +219,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0070-climbing-stairs) |
+## Depth-First Search
+|  |
+| ------- |
+| [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 <!---LeetCode Topics End-->
