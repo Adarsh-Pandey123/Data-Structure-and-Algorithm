@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0009-palindrome-number) |
 | [0048-rotate-image](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0070-climbing-stairs) |
+| [0371-sum-of-two-integers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0371-sum-of-two-integers) |
 ## Hash Table
 |  |
 | ------- |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0260-single-number-iii) |
+| [0371-sum-of-two-integers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0371-sum-of-two-integers) |
 ## Greedy
 |  |
 | ------- |
