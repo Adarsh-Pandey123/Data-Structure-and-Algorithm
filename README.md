@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0143-reorder-list) |
+| [0402-remove-k-digits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
@@ -132,6 +133,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0042-trapping-rain-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0084-largest-rectangle-in-histogram) |
+| [0402-remove-k-digits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 ## Sorting
 |  |
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0022-generate-parentheses) |
 | [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
+| [0402-remove-k-digits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 ## Bracket Sequences
@@ -180,6 +183,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0011-container-with-most-water) |
+| [0402-remove-k-digits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Linked List
 |  |
