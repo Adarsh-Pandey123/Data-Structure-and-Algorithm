@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
+| [0389-find-the-difference](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0560-subarray-sum-equals-k) |
 ## Backtracking
@@ -164,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
+| [0389-find-the-difference](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0455-assign-cookies) |
 ## Counting
 |  |
@@ -188,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0058-length-of-last-word](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0058-length-of-last-word) |
 | [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
+| [0389-find-the-difference](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 | [0402-remove-k-digits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
@@ -206,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0191-number-of-1-bits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0260-single-number-iii) |
 | [0371-sum-of-two-integers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0371-sum-of-two-integers) |
+| [0389-find-the-difference](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 ## Greedy
 |  |
 | ------- |
