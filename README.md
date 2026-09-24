@@ -272,6 +272,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
+| [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
 ## Simulation
 |  |
 | ------- |
@@ -287,4 +288,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0836-rectangle-overlap](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1401-circle-and-rectangle-overlapping) |
+## Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
+## Breadth-First Search
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
+## Binary Tree
+|  |
+| ------- |
+| [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
 <!---LeetCode Topics End-->
