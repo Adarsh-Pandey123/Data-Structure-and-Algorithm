@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1539-kth-missing-positive-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1539-kth-missing-positive-number) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [2104-sum-of-subarray-ranges](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/2104-sum-of-subarray-ranges) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3903-smallest-stable-index-i) |
 ## Binary Search
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0371-sum-of-two-integers) |
 | [0836-rectangle-overlap](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1401-circle-and-rectangle-overlapping) |
+| [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3876-construct-uniform-parity-array-ii) |
 ## Hash Table
 |  |
