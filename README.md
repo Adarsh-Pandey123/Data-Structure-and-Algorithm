@@ -273,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Simulation
 |  |
 | ------- |
@@ -292,12 +293,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
+| [0104-maximum-depth-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
 <!---LeetCode Topics End-->
