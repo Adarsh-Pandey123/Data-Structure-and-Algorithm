@@ -275,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Simulation
 |  |
 | ------- |
@@ -297,6 +298,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0700-search-in-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
@@ -304,6 +306,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0637-average-of-levels-in-binary-tree) |
 ## Binary Tree
 |  |
 | ------- |
@@ -311,6 +314,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0100-same-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0100-same-tree) |
 | [0102-binary-tree-level-order-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0102-binary-tree-level-order-traversal) |
 | [0104-maximum-depth-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0104-maximum-depth-of-binary-tree) |
+| [0637-average-of-levels-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Search Tree
 |  |
