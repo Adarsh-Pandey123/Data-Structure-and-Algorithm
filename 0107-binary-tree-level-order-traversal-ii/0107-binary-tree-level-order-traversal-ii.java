@@ -34,9 +34,9 @@ class Solution {
                     temp.offer(cur.right);
                 }
             }
-            ans.add(curr);
+            ans.add(0,curr);
         }
-        Collections.reverse(ans);
+        //Collections.reverse(ans);
         return ans;
 
     }
