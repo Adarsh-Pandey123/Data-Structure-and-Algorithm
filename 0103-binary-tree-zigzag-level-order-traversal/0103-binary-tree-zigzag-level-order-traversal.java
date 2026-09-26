@@ -14,7 +14,7 @@
  * }
  */
 class Solution {
-    public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
+    /*public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
         List<List<Integer>> ans=new ArrayList<>();
         if(root==null){
             return ans;
@@ -41,6 +41,45 @@ class Solution {
             }
             else{
             ans.add(curr);}
+            r=!r;
+        }
+        return ans;
+    }*/
+    public List<List<Integer>> zigzagLevelOrder(TreeNode root) {
+        List<List<Integer>> ans=new ArrayList<>();
+        if(root==null){
+            return ans;
+        }
+        Deque<TreeNode> temp=new LinkedList<>();
+        temp.offer(root);
+        boolean r=false;
+        while (!temp.isEmpty()){
+            List<Integer> curr=new ArrayList<>();
+            int n=temp.size();
+            for (int i = 0; i < n; i++) {
+                if(!r){
+                    TreeNode cur=temp.pollFirst();
+                    curr.add(cur.val);
+                    if (cur.left!=null){
+                        temp.offerLast(cur.left);
+                    }
+                    if (cur.right!=null){
+                        temp.offerLast(cur.right);
+                    }
+                }
+                else{
+                    TreeNode cur=temp.pollLast();
+                    curr.add(cur.val);
+                    if (cur.right!=null){
+                        temp.offerFirst(cur.right);
+                    }
+                    if (cur.left!=null){
+                        temp.offerFirst(cur.left);
+                    }
+                }
+                
+            }
+            ans.add(curr);
             r=!r;
         }
         return ans;
