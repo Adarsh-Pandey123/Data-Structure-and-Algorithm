@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 | [0260-single-number-iii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0283-move-zeroes) |
 | [0455-assign-cookies](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0455-assign-cookies) |
 | [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0074-search-a-2d-matrix) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
+| [0268-missing-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1539-kth-missing-positive-number) |
@@ -68,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0013-roman-to-integer](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0013-roman-to-integer) |
 | [0048-rotate-image](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0048-rotate-image) |
 | [0070-climbing-stairs](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0070-climbing-stairs) |
+| [0268-missing-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0371-sum-of-two-integers) |
 | [0836-rectangle-overlap](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1401-circle-and-rectangle-overlapping) |
@@ -82,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 | [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0560-subarray-sum-equals-k) |
@@ -171,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0015-3sum) |
 | [0148-sort-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0148-sort-list) |
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
+| [0268-missing-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0389-find-the-difference](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0455-assign-cookies) |
 | [0977-squares-of-a-sorted-array](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0977-squares-of-a-sorted-array) |
@@ -219,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0191-number-of-1-bits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0191-number-of-1-bits) |
 | [0260-single-number-iii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0260-single-number-iii) |
+| [0268-missing-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0268-missing-number) |
 | [0371-sum-of-two-integers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 ## Greedy
