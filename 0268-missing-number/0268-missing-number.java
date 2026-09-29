@@ -1,6 +1,6 @@
 class Solution {
     public int missingNumber(int[] arr) {
-        int i=0;
+        /*int i=0;
         while (i<arr.length){
             int correct=arr[i];
             if(arr[i]< arr.length && arr[i]!=arr[correct]){
@@ -21,7 +21,14 @@ class Solution {
 
 
         }
-        return arr.length;
+        return arr.length;*/
+        int n=arr.length;
+        int ac=0;
+        int expect=n*(n+1)/2;
+        for(int i=0;i<n;i++){
+            ac+=arr[i];
+        }
+        return expect-ac;
     }
         
 }
