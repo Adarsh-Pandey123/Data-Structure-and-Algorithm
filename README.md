@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0746-min-cost-climbing-stairs) |
 | [0860-lemonade-change](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0860-lemonade-change) |
 | [0907-sum-of-subarray-minimums](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0907-sum-of-subarray-minimums) |
+| [0977-squares-of-a-sorted-array](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0977-squares-of-a-sorted-array) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1011-capacity-to-ship-packages-within-d-days) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1539-kth-missing-positive-number](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1539-kth-missing-positive-number) |
@@ -127,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0344-reverse-string) |
 | [0455-assign-cookies](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0455-assign-cookies) |
 | [0876-middle-of-the-linked-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0876-middle-of-the-linked-list) |
+| [0977-squares-of-a-sorted-array](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0977-squares-of-a-sorted-array) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 ## Dynamic Programming
 |  |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0229-majority-element-ii) |
 | [0389-find-the-difference](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0389-find-the-difference) |
 | [0455-assign-cookies](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0455-assign-cookies) |
+| [0977-squares-of-a-sorted-array](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0977-squares-of-a-sorted-array) |
 ## Counting
 |  |
 | ------- |
