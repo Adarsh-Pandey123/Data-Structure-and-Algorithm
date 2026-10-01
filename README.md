@@ -299,6 +299,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0199-binary-tree-right-side-view) |
+| [0543-diameter-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0993-cousins-in-binary-tree) |
 ## Simulation
@@ -329,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0199-binary-tree-right-side-view) |
+| [0543-diameter-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0700-search-in-a-binary-search-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0993-cousins-in-binary-tree) |
@@ -357,6 +359,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0199-binary-tree-right-side-view) |
+| [0543-diameter-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 | [0637-average-of-levels-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0637-average-of-levels-in-binary-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0700-search-in-a-binary-search-tree) |
 | [0993-cousins-in-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0993-cousins-in-binary-tree) |
@@ -365,4 +368,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0098-validate-binary-search-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0098-validate-binary-search-tree) |
 | [0700-search-in-a-binary-search-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0700-search-in-a-binary-search-tree) |
+## DP on Trees
+|  |
+| ------- |
+| [0543-diameter-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
 <!---LeetCode Topics End-->
