@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0143-reorder-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
 | [0402-remove-k-digits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 | [0735-asteroid-collision](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0735-asteroid-collision) |
@@ -303,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
@@ -337,6 +339,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
@@ -370,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0144-binary-tree-preorder-traversal) |
+| [0145-binary-tree-postorder-traversal](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0145-binary-tree-postorder-traversal) |
 | [0199-binary-tree-right-side-view](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0543-diameter-of-binary-tree) |
