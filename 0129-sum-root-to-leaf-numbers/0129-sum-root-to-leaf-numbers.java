@@ -29,6 +29,7 @@ class Solution {
         }
         if (node.left==null && node.right==null){
             list.add(n*10+node.val);
+            return list;
         }
         solve(node.left,(n*10)+node.val,list);
         solve(node.right,(n*10)+node.val,list);
