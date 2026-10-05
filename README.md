@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0496-next-greater-element-i) |
 | [0678-valid-parenthesis-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
 | [0735-asteroid-collision](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0735-asteroid-collision) |
+| [0856-score-of-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0856-score-of-parentheses) |
 | [0907-sum-of-subarray-minimums](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0907-sum-of-subarray-minimums) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
@@ -223,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0402-remove-k-digits) |
 | [0443-string-compression](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
@@ -236,6 +238,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0032-longest-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0678-valid-parenthesis-string) |
+| [0856-score-of-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1021-remove-outermost-parentheses) |
 | [1190-reverse-substrings-between-each-pair-of-parentheses](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1190-reverse-substrings-between-each-pair-of-parentheses) |
