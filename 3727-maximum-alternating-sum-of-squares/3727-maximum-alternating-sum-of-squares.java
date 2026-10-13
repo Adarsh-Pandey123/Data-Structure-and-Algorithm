@@ -1,7 +1,4 @@
-
-import java.util.*;
-
-class Solution {
+/*class Solution {
     public long maxAlternatingSum(int[] nums) {
         int[] sorted = Arrays.stream(nums)
             .boxed()
@@ -23,4 +20,30 @@ class Solution {
 
         return maxans - minans;
     }
+}*/
+
+class Solution {
+    public long maxAlternatingSum(int[] nums) {
+        int[] freq = new int[40001];
+        long total = 0;
+
+        for (int num : nums) {
+            int x = Math.abs(num);
+            freq[x]++;
+            total += (long) x * x;
+        }
+
+        int need = nums.length / 2;
+        long smallestSum = 0;
+
+        for (int x = 0; x <= 40000 && need > 0; x++) {
+            int take = Math.min(freq[x], need);
+
+            smallestSum += (long) take * x * x;
+            need -= take;
+        }
+
+        return total - 2 * smallestSum;
+    }
 }
+
