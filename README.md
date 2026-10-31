@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3644-maximum-k-to-sort-a-permutation) |
+| [3665-twisted-mirror-path-count](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3665-twisted-mirror-path-count) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3886-sum-of-sortable-integers](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3886-sum-of-sortable-integers) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0079-word-search](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0240-search-a-2d-matrix-ii) |
 | [1254-number-of-closed-islands](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1254-number-of-closed-islands) |
+| [3665-twisted-mirror-path-count](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3665-twisted-mirror-path-count) |
 ## Algorithm X
 |  |
 | ------- |
@@ -180,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0746-min-cost-climbing-stairs](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0746-min-cost-climbing-stairs) |
 | [0907-sum-of-subarray-minimums](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/0907-sum-of-subarray-minimums) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
+| [3665-twisted-mirror-path-count](https://github.com/Adarsh-Pandey123/Data-Structure-and-Algorithm/tree/master/3665-twisted-mirror-path-count) |
 ## Stack
 |  |
 | ------- |
