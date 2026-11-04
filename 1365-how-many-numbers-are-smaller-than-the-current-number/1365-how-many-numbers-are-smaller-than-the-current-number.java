@@ -8,11 +8,10 @@ class Solution {
         for(int i=0;i<nums.length;i++){
             count[nums[i]]++;
         }
-        int[] ans=new int [nums.length];
         for(int i=0;i<nums.length;i++){
-            ans[i]=sum(nums,count,nums[i]);
+            nums[i]=sum(nums,count,nums[i]);
         }
-        return ans;
+        return nums;
     }
     static int sum(int[] nums,int[] count, int t){
         int c=0;
